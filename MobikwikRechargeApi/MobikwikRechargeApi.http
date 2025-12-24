@@ -1,0 +1,7 @@
+﻿@MobikwikRechargeApi_HostAddress = http://localhost:5081
+
+GET {{MobikwikRechargeApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
